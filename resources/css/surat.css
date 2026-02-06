@@ -1,0 +1,878 @@
+/* Surat Page Styles - Continued and Complete */
+
+/* Surat Detail Page */
+.surat-detail-container {
+    background: var(--white);
+    border-radius: var(--border-radius);
+    padding: 2rem;
+    box-shadow: var(--shadow);
+    margin-bottom: 2rem;
+}
+
+.surat-header-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 2rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 2px solid var(--light-color);
+}
+
+.surat-title h2 {
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.surat-meta {
+    color: var(--gray-color);
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.surat-status-large {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.75rem 1.5rem;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.surat-status-large.proses {
+    background-color: #fff3cd;
+    color: #856404;
+    border: 2px solid #ffeaa7;
+}
+
+.surat-status-large.selesai {
+    background-color: #d4edda;
+    color: #155724;
+    border: 2px solid #c3e6cb;
+}
+
+.surat-status-large.ditolak {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 2px solid #f5c6cb;
+}
+
+.surat-info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.info-section {
+    background: #f8fafc;
+    border-radius: var(--border-radius);
+    padding: 1.5rem;
+}
+
+.info-section h3 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid #e2e8f0;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.info-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem 0;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.info-item:last-child {
+    border-bottom: none;
+}
+
+.info-label {
+    color: var(--gray-color);
+    font-weight: 500;
+    min-width: 150px;
+}
+
+.info-value {
+    color: var(--dark-color);
+    font-weight: 600;
+    text-align: right;
+    flex: 1;
+}
+
+.info-value a {
+    color: var(--secondary-color);
+    text-decoration: none;
+}
+
+.info-value a:hover {
+    text-decoration: underline;
+}
+
+.keterangan-box {
+    background: #f8fafc;
+    border-radius: var(--border-radius);
+    padding: 1.5rem;
+    margin: 1.5rem 0;
+    border-left: 4px solid var(--secondary-color);
+}
+
+.keterangan-box h3 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.keterangan-content {
+    color: var(--dark-color);
+    line-height: 1.6;
+    white-space: pre-line;
+}
+
+.catatan-admin-box {
+    background: #fff3cd;
+    border-radius: var(--border-radius);
+    padding: 1.5rem;
+    margin: 1.5rem 0;
+    border-left: 4px solid var(--warning-color);
+}
+
+.catatan-admin-box h3 {
+    color: #856404;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.catatan-admin-content {
+    color: #856404;
+    line-height: 1.6;
+    white-space: pre-line;
+}
+
+.dokumen-section {
+    background: var(--white);
+    border-radius: var(--border-radius);
+    padding: 1.5rem;
+    margin: 1.5rem 0;
+    border: 2px solid #e2e8f0;
+}
+
+.dokumen-section h3 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.dokumen-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1rem;
+}
+
+.dokumen-item {
+    background: #f8fafc;
+    border-radius: var(--border-radius);
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    transition: var(--transition);
+    border: 1px solid transparent;
+}
+
+.dokumen-item:hover {
+    border-color: var(--secondary-color);
+    background: var(--white);
+    transform: translateY(-2px);
+}
+
+.dokumen-icon {
+    width: 50px;
+    height: 50px;
+    background: var(--secondary-color);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--white);
+    font-size: 1.5rem;
+    flex-shrink: 0;
+}
+
+.dokumen-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.dokumen-info h4 {
+    color: var(--dark-color);
+    margin-bottom: 0.25rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.dokumen-meta {
+    display: flex;
+    gap: 1rem;
+    color: var(--gray-color);
+    font-size: 0.9rem;
+}
+
+.dokumen-actions {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.btn-dokumen {
+    padding: 0.5rem;
+    border-radius: var(--border-radius);
+    background: none;
+    border: none;
+    color: var(--gray-color);
+    cursor: pointer;
+    transition: var(--transition);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+}
+
+.btn-dokumen:hover {
+    background: var(--light-color);
+    color: var(--dark-color);
+}
+
+.btn-dokumen.download:hover {
+    color: var(--success-color);
+}
+
+.btn-dokumen.delete:hover {
+    color: var(--danger-color);
+}
+
+.riwayat-section {
+    background: var(--white);
+    border-radius: var(--border-radius);
+    padding: 1.5rem;
+    margin-top: 2rem;
+    border: 2px solid #e2e8f0;
+}
+
+.riwayat-section h3 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.riwayat-timeline {
+    position: relative;
+    padding-left: 30px;
+}
+
+.riwayat-timeline::before {
+    content: '';
+    position: absolute;
+    left: 15px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: var(--light-color);
+}
+
+.riwayat-item {
+    position: relative;
+    padding: 1rem 0 1rem 1.5rem;
+    border-bottom: 1px solid var(--light-color);
+}
+
+.riwayat-item:last-child {
+    border-bottom: none;
+}
+
+.riwayat-item::before {
+    content: '';
+    position: absolute;
+    left: -16px;
+    top: 24px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--secondary-color);
+    border: 3px solid var(--white);
+    box-shadow: 0 0 0 2px var(--secondary-color);
+}
+
+.riwayat-content h4 {
+    color: var(--dark-color);
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.riwayat-content p {
+    color: var(--gray-color);
+    margin-bottom: 0.5rem;
+    line-height: 1.6;
+}
+
+.riwayat-meta {
+    display: flex;
+    gap: 1rem;
+    color: var(--gray-color);
+    font-size: 0.9rem;
+    margin-top: 0.5rem;
+}
+
+.surat-actions {
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 2px solid var(--light-color);
+    justify-content: flex-end;
+}
+
+.btn-cetak {
+    background: var(--success-color);
+    color: var(--white);
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: var(--border-radius);
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    transition: var(--transition);
+    text-decoration: none;
+}
+
+.btn-cetak:hover {
+    background: #219653;
+    transform: translateY(-2px);
+}
+
+.btn-batal {
+    background: var(--danger-color);
+    color: var(--white);
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: var(--border-radius);
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    transition: var(--transition);
+}
+
+.btn-batal:hover {
+    background: #c0392b;
+    transform: translateY(-2px);
+}
+
+.btn-batal:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.btn-batal:disabled:hover {
+    background: var(--danger-color);
+    transform: none;
+}
+
+/* Print Surat Styles */
+.surat-print-container {
+    background: var(--white);
+    border: 2px solid var(--light-color);
+    padding: 3rem;
+    max-width: 800px;
+    margin: 0 auto;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.print-header {
+    text-align: center;
+    margin-bottom: 3rem;
+    border-bottom: 3px double #000;
+    padding-bottom: 1.5rem;
+}
+
+.print-header h1 {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+}
+
+.print-header h2 {
+    font-size: 18px;
+    font-weight: normal;
+    margin-bottom: 0.5rem;
+}
+
+.print-header p {
+    font-size: 14px;
+    margin-bottom: 0.25rem;
+}
+
+.print-content {
+    line-height: 1.8;
+    margin-bottom: 2rem;
+}
+
+.print-ttd {
+    margin-top: 4rem;
+    text-align: right;
+    padding-right: 3rem;
+}
+
+.print-location-date {
+    margin-bottom: 4rem;
+}
+
+.print-location-date p {
+    text-align: right;
+    margin-bottom: 0.5rem;
+}
+
+.print-signature {
+    border-top: 1px solid #000;
+    padding-top: 1rem;
+    width: 200px;
+    margin-left: auto;
+    margin-right: 3rem;
+    text-align: center;
+}
+
+.print-signature h3 {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+.print-signature p {
+    font-size: 14px;
+    margin: 0;
+}
+
+.print-watermark {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(-45deg);
+    font-size: 80px;
+    color: rgba(0, 0, 0, 0.1);
+    z-index: -1;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* Stats Cards for Surat */
+.surat-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.stat-card-surat {
+    background: var(--white);
+    border-radius: var(--border-radius);
+    padding: 1.5rem;
+    box-shadow: var(--shadow);
+    text-align: center;
+    transition: var(--transition);
+    border-top: 4px solid;
+}
+
+.stat-card-surat:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.stat-card-surat.total {
+    border-color: var(--primary-color);
+}
+
+.stat-card-surat.proses {
+    border-color: var(--warning-color);
+}
+
+.stat-card-surat.selesai {
+    border-color: var(--success-color);
+}
+
+.stat-card-surat.ditolak {
+    border-color: var(--danger-color);
+}
+
+.stat-icon-surat {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: inherit;
+}
+
+.stat-card-surat.total .stat-icon-surat {
+    color: var(--primary-color);
+}
+
+.stat-card-surat.proses .stat-icon-surat {
+    color: var(--warning-color);
+}
+
+.stat-card-surat.selesai .stat-icon-surat {
+    color: var(--success-color);
+}
+
+.stat-card-surat.ditolak .stat-icon-surat {
+    color: var(--danger-color);
+}
+
+.stat-number-surat {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    color: inherit;
+}
+
+.stat-label-surat {
+    color: var(--gray-color);
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+/* Surat Tracking */
+.tracking-container {
+    background: var(--white);
+    border-radius: var(--border-radius);
+    padding: 2rem;
+    box-shadow: var(--shadow);
+    margin-bottom: 2rem;
+}
+
+.tracking-header h3 {
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.tracking-steps {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    padding: 2rem 0;
+}
+
+.tracking-steps::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 10%;
+    right: 10%;
+    height: 3px;
+    background: var(--light-color);
+    transform: translateY(-50%);
+    z-index: 1;
+}
+
+.tracking-step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+    flex: 1;
+}
+
+.step-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: var(--white);
+    border: 3px solid var(--light-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    color: var(--gray-color);
+    margin-bottom: 1rem;
+    transition: var(--transition);
+}
+
+.step-icon.completed {
+    background: var(--success-color);
+    border-color: var(--success-color);
+    color: var(--white);
+}
+
+.step-icon.active {
+    background: var(--secondary-color);
+    border-color: var(--secondary-color);
+    color: var(--white);
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(52, 152, 219, 0.7);
+    }
+    70% {
+        box-shadow: 0 0 0 10px rgba(52, 152, 219, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(52, 152, 219, 0);
+    }
+}
+
+.step-label {
+    color: var(--dark-color);
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 0.5rem;
+}
+
+.step-date {
+    color: var(--gray-color);
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+/* Upload Dokumen Modal */
+.upload-dokumen-container {
+    background: var(--white);
+    border-radius: var(--border-radius);
+    padding: 2rem;
+}
+
+.upload-area {
+    border: 2px dashed var(--secondary-color);
+    border-radius: var(--border-radius);
+    padding: 3rem 2rem;
+    text-align: center;
+    background: #f8fafc;
+    cursor: pointer;
+    transition: var(--transition);
+    margin-bottom: 1.5rem;
+}
+
+.upload-area:hover {
+    background: #e3f2fd;
+    border-color: #2980b9;
+}
+
+.upload-area.dragover {
+    background: #e3f2fd;
+    border-color: #2980b9;
+    transform: scale(1.02);
+}
+
+.upload-icon {
+    font-size: 3rem;
+    color: var(--secondary-color);
+    margin-bottom: 1rem;
+}
+
+.upload-text h4 {
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+}
+
+.upload-text p {
+    color: var(--gray-color);
+    margin-bottom: 0;
+}
+
+.file-list {
+    margin-top: 1.5rem;
+}
+
+.file-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    background: #f8fafc;
+    border-radius: var(--border-radius);
+    margin-bottom: 0.75rem;
+    border: 1px solid #e2e8f0;
+}
+
+.file-icon {
+    color: var(--secondary-color);
+    font-size: 1.5rem;
+}
+
+.file-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.file-name {
+    color: var(--dark-color);
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.file-size {
+    color: var(--gray-color);
+    font-size: 0.9rem;
+}
+
+.file-remove {
+    background: none;
+    border: none;
+    color: var(--danger-color);
+    cursor: pointer;
+    padding: 0.5rem;
+    border-radius: 50%;
+    transition: var(--transition);
+}
+
+.file-remove:hover {
+    background: #f8d7da;
+}
+
+/* Responsive Styles for Surat */
+@media (max-width: 992px) {
+    .surat-info-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .tracking-steps {
+        flex-direction: column;
+        align-items: flex-start;
+        padding-left: 2rem;
+    }
+    
+    .tracking-steps::before {
+        top: 0;
+        bottom: 0;
+        left: 15px;
+        right: auto;
+        width: 3px;
+        height: auto;
+        transform: none;
+    }
+    
+    .tracking-step {
+        flex-direction: row;
+        align-items: flex-start;
+        gap: 1rem;
+        margin-bottom: 2rem;
+        width: 100%;
+    }
+    
+    .step-icon {
+        margin-bottom: 0;
+    }
+    
+    .step-content {
+        flex: 1;
+    }
+    
+    .step-label,
+    .step-date {
+        text-align: left;
+    }
+}
+
+@media (max-width: 768px) {
+    .surat-detail-container {
+        padding: 1rem;
+    }
+    
+    .surat-header-info {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .surat-status-large {
+        align-self: flex-start;
+    }
+    
+    .dokumen-list {
+        grid-template-columns: 1fr;
+    }
+    
+    .surat-actions {
+        flex-direction: column;
+    }
+    
+    .btn-cetak,
+    .btn-batal {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .surat-stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .print-header {
+        padding: 1rem;
+    }
+    
+    .print-header h1 {
+        font-size: 20px;
+    }
+    
+    .print-header h2 {
+        font-size: 16px;
+    }
+    
+    .surat-print-container {
+        padding: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .surat-stats-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .info-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.25rem;
+    }
+    
+    .info-label {
+        min-width: auto;
+    }
+    
+    .info-value {
+        text-align: left;
+    }
+    
+    .print-signature {
+        width: 100%;
+        margin-right: 0;
+    }
+}
